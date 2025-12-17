@@ -1,0 +1,411 @@
+.market-detail {
+  width: 100%;
+}
+
+.title-block {
+  background: #fff;
+  padding: 40px 60px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.title-block h1 {
+  font-size: 36px;
+  margin: 0 0 8px 0;
+  color: #111;
+}
+
+.title-block p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.section {
+  padding-top: 10px;
+  padding-bottom: 20px;
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+.section h1{
+  font-size: 36px;
+  margin: 0 0 8px 0;
+  color: #111;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  font-size: 28px;
+  margin: 0 0 8px 0;
+  color: #111;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+  margin: 0;
+}
+
+.description {
+  max-width: fit-content;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.chart {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  height: 260px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.category-tile {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  height: 120px;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.list-box {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.list-box h3 {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+  color: #111;
+}
+
+.list-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list-box li {
+  padding: 8px 0;
+  color: #555;
+  border-bottom: 1px solid #eee;
+}
+
+.list-box li:last-child {
+  border-bottom: none;
+}
+
+.insights-box {
+  background: #f1e9f7;
+  border-left: 4px solid #51087e;
+  padding: 24px;
+  border-radius: 8px;
+  width: 80%;
+  margin: auto;
+}
+
+.insights-box p {
+  margin: 8px 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+.insights-box p:first-child {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.reports-grid {
+  display: flex;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.report-card {
+  width: 320px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.report-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cta-section {
+  background: #51087e;
+  color: white;
+  text-align: center;
+  padding: 60px 80px;
+}
+
+.cta-section h2 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.cta-section button {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: #51087e;
+  font-weight: bold;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.cta-section button:hover {
+  background: #f7f7f7;
+}
+
+
+.method-box{
+  background-color: #bcbcbc;
+  padding: 20px 10px;
+  border-radius: 10px;
+}
+
+.method-box p{
+  font-size:larger;
+}
+
+/* ---------- Tailwind → Pure CSS replacements ---------- */
+
+.tab-header-container {
+  max-width: 96rem;       /* 6xl */
+  margin: 0 auto;
+  padding: 40px;          /* p-10 */
+  
+}
+
+.tab-list {
+  display: flex;
+  gap: 48px;              /* gap-12 */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  /* justify-content: center;
+  align-items: center;
+  text-align: center; */
+}
+
+.tab-btn {
+  font-size: 18px;        /* text-lg */
+  font-weight: 500;       /* font-medium */
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  transition: opacity 0.2s;
+}
+
+.tab-btn.active {
+  font-weight: 800;       /* font-extrabold */
+  background-color: rgb(175, 175, 175);
+  border-radius: 20px;
+  
+}
+
+.tab-content-container {
+  max-width: 96rem;       /* 6xl */
+  margin: 0 auto 48px auto; /* mb-12 */
+  margin-left: 32px;      /* ml-8 */
+  margin-right: 32px;     /* mr-8 */
+}
+
+.bullet-large {
+  list-style: disc;
+  padding-left: 32px;     /* pl-8 */
+  font-size: 24px;        /* text-2xl */
+  margin-bottom: 32px;    /* mb-8 */
+  line-height: 1.6;
+}
+
+.bullet-large.mt-8 {
+  margin-top: 32px;
+}
+
+/* Chart image wrap */
+/* Chart box → side-by-side layout */
+.chart-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+/* Left text area */
+.chart-text {
+  flex: 1;
+}
+
+/* Right chart image */
+.chart-img {
+  flex: 1;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+/* Optional label below image */
+.chart-label {
+  text-align: right;
+  font-size: 14px;
+  margin-top: 8px;
+  color: #666;
+}
+
+/* Mobile fallback */
+@media (max-width: 900px) {
+  .chart-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .chart-text {
+    order: 2;
+  }
+
+  .chart-img {
+    order: 1;
+    max-width: 100%;
+  }
+
+  .chart-label {
+    text-align: center;
+  }
+}
+
+
+/* Tables in Data tab */
+table.w-full {
+  width: 100%;
+}
+
+table.border {
+  border: 1px solid black;
+}
+
+.border-collapse {
+  border-collapse: collapse;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.space-y-6 > * + * {
+  margin-top: 1.5rem;
+}
+
+/* No Data Available Styles */
+.no-data-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px;
+  text-align: center;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 2px dashed #e5e7eb;
+  margin: 40px 0;
+}
+
+.no-data-icon {
+  margin-bottom: 24px;
+  opacity: 0.6;
+}
+
+.no-data-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 12px 0;
+}
+
+.no-data-message {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 0 24px 0;
+}
+
+.no-data-button {
+  padding: 12px 24px;
+  background: #51087e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.no-data-button:hover {
+  background: #3d0661;
+}
